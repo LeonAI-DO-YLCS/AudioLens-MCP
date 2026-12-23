@@ -37,3 +37,7 @@ Use fresh sessions and blind scoring. Ask for source, order, approximate timing,
 Publish a results table, reproduction steps and decision in a PR. Choose configuration, upstream change, adapter or stop. If structured data performs equally well, make images optional. Keep the original model and prompt fixed until the first comparison is complete.
 
 Open decisions after the pilot include target client, acceptable latency, distribution license and whether live microphone support warrants a separate milestone.
+
+## Classifier selection before the controlled comparison
+
+Compare CED-Tiny with YAMNet on CPU using the [classifier pilot](docs/research/sound-classifier.md). Keep CLAP optional for free-text queries. No production backend has been validated.

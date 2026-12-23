@@ -7,3 +7,5 @@ The first milestone is a comparison against existing tools. Reuse existing analy
 No server, model weights, recordings or installable package are included. See the repository pull requests for proposed requirements and evaluation design.
 
 [Requirements and prior art](REQUIREMENTS.md) | [Evaluation plan](PLAN.md)
+
+[Sound classifier decision](docs/research/sound-classifier.md) | [Published benchmark data](docs/research/audio-models.csv)
