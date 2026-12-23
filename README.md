@@ -11,3 +11,5 @@ No server, model weights, recordings or installable package are included. See th
 [Sound classifier decision](docs/research/sound-classifier.md) | [Published benchmark data](docs/research/audio-models.csv)
 
 [P0 CPU benchmark results](benchmarks/p0/README.md)
+
+[P1 simultaneous recognition and onset timing](benchmarks/p1/README.md)
