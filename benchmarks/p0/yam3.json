@@ -1,0 +1,17 @@
+{
+  "model": "yam",
+  "trial": 3,
+  "provider": [
+    "CPUExecutionProvider"
+  ],
+  "threads": 4,
+  "load_ms": 129.30390000110492,
+  "first_ms": 51.81820000143489,
+  "baseline_MiB": 50.3046875,
+  "loaded_MiB": 74.3828125,
+  "peak_MiB": 98.8984375,
+  "median_ms": 36.900300001434516,
+  "p95_ms": 44.64103500067722,
+  "mean_ms": 35.99484649996157,
+  "rtf": 0.0071989692999923135
+}

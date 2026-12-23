@@ -9,3 +9,5 @@ No server, model weights, recordings or installable package are included. See th
 [Requirements and prior art](REQUIREMENTS.md) | [Evaluation plan](PLAN.md)
 
 [Sound classifier decision](docs/research/sound-classifier.md) | [Published benchmark data](docs/research/audio-models.csv)
+
+[P0 CPU benchmark results](benchmarks/p0/README.md)

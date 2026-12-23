@@ -1,0 +1,50 @@
+Dog|Bark|Bow-wow
+Crowing
+Pig|Oink
+Cattle|Moo
+Frog|Croak
+Cat|Meow
+Cluck|Chicken
+Insect
+Sheep|Bleat
+Crow|Caw
+Rain|Rain on surface
+Waves|Ocean
+Fire|Crackle
+Cricket
+Bird vocalization|Chirp
+Drip
+Wind
+Pour
+Toilet flush
+Thunder|Thunderstorm
+Baby cry
+Sneeze
+Clapping|Applause
+Breathing
+Cough
+Walk
+Laughter
+Toothbrush
+Snoring
+-
+Knock
+-
+Typing|Computer keyboard
+Creak
+-
+-
+Vacuum cleaner
+Alarm clock
+Tick|Tick-tock
+Shatter|Glass
+Helicopter
+Chainsaw
+Siren|Police car (siren)|Ambulance (siren)
+Vehicle horn|Honk
+Engine|Idling|Accelerating
+Train|Rail transport
+Church bell
+Fixed-wing aircraft|Aircraft
+Fireworks|Firecracker
+Sawing

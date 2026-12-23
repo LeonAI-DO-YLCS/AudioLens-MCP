@@ -1,0 +1,17 @@
+{
+  "model": "ced",
+  "trial": 3,
+  "provider": [
+    "CPUExecutionProvider"
+  ],
+  "threads": 4,
+  "load_ms": 277.67360000143526,
+  "first_ms": 130.60419999965234,
+  "baseline_MiB": 50.25,
+  "loaded_MiB": 72.14453125,
+  "peak_MiB": 80.4765625,
+  "median_ms": 125.43785000161733,
+  "p95_ms": 139.71613999783585,
+  "mean_ms": 120.47067224993953,
+  "rtf": 0.024094134449987904
+}
