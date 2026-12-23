@@ -56,5 +56,17 @@ write('predictions.csv',list(pred.values()))
 write('by-class.csv',byclass)
 u,v=[sum(r[m+'_mapped']==r['truth'] and r[o+'_mapped']!=r['truth'] for r in pred.values()) for m,o in [('ced','yam'),('yam','ced')]]
 report['paired']={'ced_only':u,'yam_only':v,'exact_p':binomtest(u,u+v).pvalue if u+v else 1}
+# Resample original Freesound sources as units to preserve within-source dependence.
+sources={r['filename']:r['src_file'] for r in rows(D/'esc.csv')}
+clusters={}
+for k,r in pred.items():
+ delta=int(r['ced_mapped']==r['truth'])-int(r['yam_mapped']==r['truth'])
+ clusters.setdefault(sources[k],[]).append(delta)
+sums=np.array([sum(v) for v in clusters.values()])
+counts=np.array([len(v) for v in clusters.values()])
+rng=np.random.default_rng(20261223)
+samples=rng.integers(len(sums),size=(10000,len(sums)))
+gap=100*sums[samples].sum(1)/counts[samples].sum(1)
+report['source_bootstrap']=dict(n_sources=len(sums),repeats=10000,gap_pp_95=np.percentile(gap,[2.5,97.5]).tolist())
 print(report)
 (R/'summary.json').write_text(json.dumps(report,indent=2)+'\n')

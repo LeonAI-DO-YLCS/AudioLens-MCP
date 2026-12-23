@@ -1,0 +1,369 @@
+file,truth,ced_mapped,ced_native,yam_mapped,yam_native
+1-100032-A-0.wav,dog,dog,Bark,dog,Silence
+1-100038-A-14.wav,chirping_birds,chirping_birds,Bird,chirping_birds,Animal
+1-100210-A-36.wav,vacuum_cleaner,engine,Jet engine,engine,Jet engine
+1-100210-B-36.wav,vacuum_cleaner,vacuum_cleaner,Jet engine,vacuum_cleaner,Jet engine
+1-101296-A-19.wav,thunderstorm,thunderstorm,Thunder,thunderstorm,Thunderstorm
+1-101296-B-19.wav,thunderstorm,thunderstorm,Thunder,thunderstorm,Thunderstorm
+1-101336-A-30.wav,door_wood_knock,door_wood_knock,Knock,door_wood_knock,Silence
+1-103298-A-9.wav,crow,crow,Crow,crow,Animal
+1-103995-A-30.wav,door_wood_knock,door_wood_knock,Knock,door_wood_knock,Silence
+1-103999-A-30.wav,door_wood_knock,door_wood_knock,Knock,door_wood_knock,Silence
+1-104089-A-22.wav,clapping,clapping,Clapping,clapping,Clapping
+1-104089-B-22.wav,clapping,clapping,Clapping,clapping,Clapping
+1-105224-A-22.wav,clapping,clapping,Applause,clapping,Applause
+1-110389-A-0.wav,dog,dog,Bark,dog,Silence
+1-110537-A-22.wav,clapping,clapping,Applause,clapping,Applause
+1-115521-A-19.wav,thunderstorm,thunderstorm,Thunder,thunderstorm,Thunderstorm
+1-115545-A-48.wav,fireworks,fireworks,Fireworks,fireworks,Silence
+1-115545-B-48.wav,fireworks,fireworks,Fireworks,fireworks,Silence
+1-115545-C-48.wav,fireworks,fireworks,Fireworks,fireworks,Explosion
+1-115546-A-48.wav,fireworks,fireworks,Fireworks,fireworks,Explosion
+1-115920-A-22.wav,clapping,clapping,Clapping,clapping,Clapping
+1-115920-B-22.wav,clapping,clapping,Clapping,clapping,Clapping
+1-115921-A-22.wav,clapping,clapping,Clapping,clapping,Clapping
+1-116765-A-41.wav,chainsaw,chainsaw,Chainsaw,engine,Engine
+1-11687-A-47.wav,airplane,airplane,Vehicle,airplane,Vehicle
+1-118559-A-17.wav,pouring_water,water_drops,Water,water_drops,Water
+1-119125-A-45.wav,train,train,Train,train,Vehicle
+1-121951-A-8.wav,sheep,sheep,Sheep,sheep,"Livestock, farm animals, working animals"
+1-12653-A-15.wav,water_drops,water_drops,Drip,water_drops,Drip
+1-12654-A-15.wav,water_drops,water_drops,Drip,water_drops,Silence
+1-12654-B-15.wav,water_drops,clock_tick,Tick,water_drops,Silence
+1-13571-A-46.wav,church_bells,church_bells,Church bell,church_bells,Bell
+1-13572-A-46.wav,church_bells,church_bells,Church bell,church_bells,Bell
+1-13613-A-37.wav,clock_alarm,engine,Jackhammer,clock_alarm,Alarm clock
+1-137-A-32.wav,keyboard_typing,keyboard_typing,Computer keyboard,keyboard_typing,Typing
+1-137296-A-16.wav,wind,thunderstorm,Thunder,thunderstorm,Thunderstorm
+1-14262-A-37.wav,clock_alarm,clock_alarm,Alarm clock,clock_alarm,Alarm clock
+1-155858-A-25.wav,footsteps,footsteps,Walk,footsteps,"Walk, footsteps"
+1-155858-B-25.wav,footsteps,footsteps,Walk,footsteps,"Walk, footsteps"
+1-155858-C-25.wav,footsteps,footsteps,Walk,footsteps,"Walk, footsteps"
+1-155858-D-25.wav,footsteps,footsteps,Walk,footsteps,"Walk, footsteps"
+1-155858-E-25.wav,footsteps,footsteps,Walk,fireworks,Fireworks
+1-155858-F-25.wav,footsteps,footsteps,Walk,footsteps,"Walk, footsteps"
+1-15689-A-4.wav,frog,frog,Frog,frog,Frog
+1-15689-B-4.wav,frog,frog,Frog,frog,Frog
+1-160563-A-48.wav,fireworks,fireworks,Fireworks,fireworks,Fireworks
+1-160563-B-48.wav,fireworks,fireworks,Fireworks,fireworks,Explosion
+1-16568-A-3.wav,cow,cow,Livestock,cow,Silence
+1-16746-A-15.wav,water_drops,water_drops,Drip,clock_tick,Silence
+1-17092-A-27.wav,brushing_teeth,brushing_teeth,Toothbrush,dog,Animal
+1-17092-B-27.wav,brushing_teeth,brushing_teeth,Toothbrush,dog,Silence
+1-17124-A-43.wav,car_horn,car_horn,Vehicle horn,car_horn,Silence
+1-17150-A-12.wav,crackling_fire,crackling_fire,Fire,crackling_fire,Fire
+1-172649-A-40.wav,helicopter,helicopter,Vehicle,engine,Vehicle
+1-172649-B-40.wav,helicopter,helicopter,Vehicle,engine,Vehicle
+1-172649-C-40.wav,helicopter,helicopter,Helicopter,engine,Vehicle
+1-172649-D-40.wav,helicopter,helicopter,Vehicle,helicopter,Helicopter
+1-172649-E-40.wav,helicopter,helicopter,Helicopter,helicopter,Vehicle
+1-172649-F-40.wav,helicopter,helicopter,Helicopter,helicopter,Vehicle
+1-17367-A-10.wav,rain,rain,Rain,rain,Water
+1-17565-A-12.wav,crackling_fire,crackling_fire,Crumpling,crackling_fire,"Crumpling, crinkling"
+1-17585-A-7.wav,insects,insects,Bee,insects,Wild animals
+1-17742-A-12.wav,crackling_fire,crackling_fire,Patter,crackling_fire,Keys jangling
+1-17808-A-12.wav,crackling_fire,rain,Rain on surface,crackling_fire,Patter
+1-17808-B-12.wav,crackling_fire,crackling_fire,Fire,crackling_fire,Patter
+1-1791-A-26.wav,laughing,laughing,Snicker,laughing,Silence
+1-17970-A-4.wav,frog,frog,Frog,frog,Animal
+1-18074-A-6.wav,hen,hen,Chicken,hen,Animal
+1-18074-B-6.wav,hen,hen,Chicken,hen,Animal
+1-181071-A-40.wav,helicopter,helicopter,Helicopter,helicopter,Helicopter
+1-181071-B-40.wav,helicopter,helicopter,Helicopter,helicopter,Helicopter
+1-18527-A-44.wav,engine,engine,Vehicle,engine,Vehicle
+1-18527-B-44.wav,engine,engine,Vehicle,engine,Vehicle
+1-18631-A-23.wav,breathing,breathing,Breathing,breathing,Gasp
+1-187207-A-20.wav,crying_baby,laughing,Laughter,hen,Speech
+1-18755-A-4.wav,frog,frog,Frog,frog,Animal
+1-18755-B-4.wav,frog,frog,Frog,frog,Frog
+1-18757-A-4.wav,frog,frog,Frog,pig,Animal
+1-18810-A-49.wav,hand_saw,hand_saw,Sawing,hand_saw,Wood
+1-19026-A-43.wav,car_horn,car_horn,Vehicle horn,car_horn,Silence
+1-19111-A-24.wav,coughing,coughing,Throat clearing,coughing,Silence
+1-19118-A-24.wav,coughing,pig,Plop,coughing,Silence
+1-19501-A-7.wav,insects,insects,Fly,insects,Silence
+1-196660-A-8.wav,sheep,sheep,Sheep,sheep,"Livestock, farm animals, working animals"
+1-196660-B-8.wav,sheep,sheep,Sheep,sheep,"Livestock, farm animals, working animals"
+1-19840-A-36.wav,vacuum_cleaner,vacuum_cleaner,White noise,engine,Vehicle
+1-19872-A-36.wav,vacuum_cleaner,vacuum_cleaner,Vacuum cleaner,vacuum_cleaner,Vehicle
+1-19872-B-36.wav,vacuum_cleaner,vacuum_cleaner,Vacuum cleaner,helicopter,Vehicle
+1-19898-A-41.wav,chainsaw,chainsaw,Chainsaw,chainsaw,Chainsaw
+1-19898-B-41.wav,chainsaw,chainsaw,Chainsaw,chainsaw,Chainsaw
+1-19898-C-41.wav,chainsaw,chainsaw,Chainsaw,chainsaw,Chainsaw
+1-20133-A-39.wav,glass_breaking,glass_breaking,Breaking,glass_breaking,Silence
+1-202111-A-3.wav,cow,cow,Cattle,breathing,"Roaring cats (lions, tigers)"
+1-20545-A-28.wav,snoring,breathing,Sigh,breathing,Silence
+1-20736-A-18.wav,toilet_flush,toilet_flush,Toilet flush,toilet_flush,Toilet flush
+1-208757-A-2.wav,pig,pig,Speech,pig,Speech
+1-208757-B-2.wav,pig,pig,Animal,pig,Animal
+1-208757-C-2.wav,pig,pig,Animal,pig,Animal
+1-208757-D-2.wav,pig,pig,Animal,pig,Animal
+1-208757-E-2.wav,pig,pig,Animal,pig,Animal
+1-211527-A-20.wav,crying_baby,crying_baby,Baby cry,crying_baby,"Crying, sobbing"
+1-211527-B-20.wav,crying_baby,crying_baby,Crying,laughing,Laughter
+1-211527-C-20.wav,crying_baby,crying_baby,Baby cry,crying_baby,"Crying, sobbing"
+1-21189-A-10.wav,rain,rain,Rain on surface,rain,Water
+1-21421-A-46.wav,church_bells,church_bells,Church bell,church_bells,Bell
+1-21934-A-38.wav,clock_tick,clock_tick,Tick-tock,clock_tick,Music
+1-21935-A-38.wav,clock_tick,clock_tick,Tick-tock,clock_tick,Clock
+1-223162-A-25.wav,footsteps,door_wood_knock,Knock,door_wood_knock,Silence
+1-22694-A-20.wav,crying_baby,crying_baby,Crying,crying_baby,"Crying, sobbing"
+1-22694-B-20.wav,crying_baby,crying_baby,Crying,crying_baby,"Crying, sobbing"
+1-22804-A-46.wav,church_bells,church_bells,Change ringing (campanology),church_bells,Bell
+1-22882-A-44.wav,engine,engine,Vehicle,engine,Vehicle
+1-23094-A-15.wav,water_drops,glass_breaking,Glass,glass_breaking,Telephone
+1-23094-B-15.wav,water_drops,glass_breaking,Glass,glass_breaking,Music
+1-23222-A-19.wav,thunderstorm,thunderstorm,Thunder,thunderstorm,Thunderstorm
+1-23222-B-19.wav,thunderstorm,thunderstorm,Thunder,wind,Wind
+1-23706-A-49.wav,hand_saw,hand_saw,Sawing,hand_saw,Rub
+1-24074-A-43.wav,car_horn,car_horn,Vehicle,siren,Vehicle
+1-24076-A-43.wav,car_horn,car_horn,Vehicle,car_horn,Vehicle
+1-24524-A-19.wav,thunderstorm,thunderstorm,Thunder,thunderstorm,Explosion
+1-24524-B-19.wav,thunderstorm,thunderstorm,Thunder,thunderstorm,Thunderstorm
+1-24524-C-19.wav,thunderstorm,thunderstorm,Thunder,fireworks,Explosion
+1-24796-A-47.wav,airplane,airplane,Vehicle,airplane,Vehicle
+1-254507-A-43.wav,car_horn,car_horn,Music,engine,Vehicle
+1-25777-A-48.wav,fireworks,fireworks,Fireworks,fireworks,Explosion
+1-25781-A-48.wav,fireworks,fireworks,Fireworks,fireworks,Fireworks
+1-260640-A-2.wav,pig,pig,Animal,pig,Animal
+1-260640-B-2.wav,pig,pig,Animal,pig,Animal
+1-260640-C-2.wav,pig,pig,Pig,pig,Pig
+1-26143-A-21.wav,sneezing,sneezing,Sneeze,coughing,Silence
+1-26176-A-43.wav,car_horn,car_horn,Vehicle horn,car_horn,Silence
+1-26177-A-43.wav,car_horn,car_horn,Vehicle,train,Silence
+1-26188-A-30.wav,door_wood_knock,door_wood_knock,Knock,door_wood_knock,Knock
+1-26222-A-10.wav,rain,rain,Rain,rain,Water
+1-26806-A-1.wav,rooster,rooster,Crowing,hen,Silence
+1-27403-A-28.wav,snoring,snoring,Snoring,breathing,Breathing
+1-27405-A-28.wav,snoring,snoring,Snoring,breathing,Breathing
+1-27724-A-1.wav,rooster,rooster,Crowing,train,Silence
+1-28005-A-18.wav,toilet_flush,toilet_flush,Toilet flush,toilet_flush,Toilet flush
+1-28135-A-11.wav,sea_waves,sea_waves,Ocean,sea_waves,Ocean
+1-28135-B-11.wav,sea_waves,sea_waves,Ocean,sea_waves,Water
+1-28808-A-43.wav,car_horn,car_horn,Toot,car_horn,Vehicle
+1-29532-A-16.wav,wind,helicopter,Helicopter,airplane,Vehicle
+1-29561-A-10.wav,rain,rain,Rain on surface,engine,Vehicle
+1-29680-A-21.wav,sneezing,sneezing,Sneeze,coughing,Silence
+1-30039-A-26.wav,laughing,laughing,Speech,laughing,Speech
+1-30043-A-26.wav,laughing,laughing,Snicker,laughing,Speech
+1-30214-A-18.wav,toilet_flush,toilet_flush,Toilet flush,toilet_flush,Toilet flush
+1-30226-A-0.wav,dog,dog,Animal,dog,Animal
+1-30344-A-0.wav,dog,dog,Animal,dog,"Domestic animals, pets"
+1-30709-A-23.wav,breathing,breathing,Breathing,breathing,Breathing
+1-30709-B-23.wav,breathing,breathing,Breathing,breathing,Snort
+1-30709-C-23.wav,breathing,breathing,Breathing,breathing,Gasp
+1-30830-A-24.wav,coughing,coughing,Throat clearing,coughing,Silence
+1-31251-A-6.wav,hen,hen,Chicken,hen,Animal
+1-31251-B-6.wav,hen,hen,Fowl,crow,Animal
+1-31482-A-42.wav,siren,siren,Siren,siren,Siren
+1-31482-B-42.wav,siren,siren,Emergency vehicle,siren,Emergency vehicle
+1-31748-A-21.wav,sneezing,sneezing,Whoosh,sneezing,Silence
+1-31836-A-4.wav,frog,frog,Frog,frog,Frog
+1-31836-B-4.wav,frog,frog,Frog,frog,Frog
+1-32318-A-0.wav,dog,dog,Animal,dog,Dog
+1-33658-A-26.wav,laughing,laughing,Laughter,laughing,Speech
+1-34094-A-5.wav,cat,cat,Cat,cat,Cat
+1-34094-B-5.wav,cat,cat,Cat,cat,Animal
+1-34119-A-1.wav,rooster,rooster,Crowing,hen,Silence
+1-34119-B-1.wav,rooster,rooster,Crowing,hen,Silence
+1-34495-A-14.wav,chirping_birds,chirping_birds,Bird,chirping_birds,Animal
+1-34497-A-14.wav,chirping_birds,chirping_birds,Bird,chirping_birds,Wild animals
+1-34853-A-37.wav,clock_alarm,clock_alarm,Alarm,clock_alarm,Alarm clock
+1-35687-A-38.wav,clock_tick,clock_tick,Tick-tock,clock_tick,"Inside, small room"
+1-36164-A-26.wav,laughing,laughing,Giggle,laughing,Silence
+1-36164-B-26.wav,laughing,laughing,Laughter,laughing,Laughter
+1-36393-A-23.wav,breathing,breathing,Gasp,breathing,Silence
+1-36397-A-23.wav,breathing,breathing,Snort,breathing,Silence
+1-36400-A-23.wav,breathing,breathing,Gasp,breathing,Silence
+1-36402-A-23.wav,breathing,breathing,Gasp,breathing,Silence
+1-36929-A-47.wav,airplane,engine,Vehicle,engine,Vehicle
+1-38559-A-14.wav,chirping_birds,chirping_birds,Bird vocalization,chirping_birds,Wild animals
+1-38560-A-14.wav,chirping_birds,chirping_birds,Bird vocalization,chirping_birds,Silence
+1-39835-A-9.wav,crow,crow,Crow,crow,Animal
+1-39835-B-9.wav,crow,crow,Crow,crow,Animal
+1-39901-A-11.wav,sea_waves,sea_waves,Boat,sea_waves,"Boat, Water vehicle"
+1-39901-B-11.wav,sea_waves,sea_waves,Ocean,train,Vehicle
+1-39923-A-1.wav,rooster,rooster,Crowing,hen,Animal
+1-39937-A-28.wav,snoring,snoring,Snoring,breathing,Breathing
+1-40154-A-46.wav,church_bells,church_bells,Change ringing (campanology),church_bells,Bell
+1-40621-A-28.wav,snoring,snoring,Snoring,breathing,Breathing
+1-40730-A-1.wav,rooster,rooster,Crowing,hen,Animal
+1-40967-A-28.wav,snoring,snoring,Snoring,breathing,Breathing
+1-4211-A-12.wav,crackling_fire,crackling_fire,Fire,glass_breaking,Cap gun
+1-42139-A-38.wav,clock_tick,clock_tick,Synthesizer,clock_tick,Mechanisms
+1-43382-A-1.wav,rooster,rooster,Crowing,hen,Animal
+1-43760-A-11.wav,sea_waves,sea_waves,Boat,sea_waves,Stream
+1-43807-A-47.wav,airplane,airplane,Vehicle,airplane,Vehicle
+1-43807-B-47.wav,airplane,airplane,Vehicle,airplane,Vehicle
+1-43807-C-47.wav,airplane,airplane,Vehicle,airplane,Vehicle
+1-43807-D-47.wav,airplane,airplane,Vehicle,airplane,Vehicle
+1-44831-A-1.wav,rooster,rooster,Crowing,hen,Silence
+1-45641-A-27.wav,brushing_teeth,brushing_teeth,Toothbrush,brushing_teeth,Toothbrush
+1-46040-A-14.wav,chirping_birds,chirping_birds,Bird,chirping_birds,Animal
+1-46272-A-12.wav,crackling_fire,crackling_fire,Fire,crackling_fire,Fire
+1-46274-A-18.wav,toilet_flush,toilet_flush,Toilet flush,toilet_flush,Toilet flush
+1-46353-A-49.wav,hand_saw,hand_saw,Sawing,hand_saw,Sawing
+1-46744-A-36.wav,vacuum_cleaner,engine,Blender,engine,Vehicle
+1-46938-A-7.wav,insects,insects,Insect,insects,Insect
+1-46938-B-7.wav,insects,insects,Insect,insects,Insect
+1-47250-A-41.wav,chainsaw,engine,Vehicle,engine,Vehicle
+1-47250-B-41.wav,chainsaw,chainsaw,Vehicle,engine,Vehicle
+1-47273-A-21.wav,sneezing,sneezing,Sneeze,sneezing,Silence
+1-47274-A-21.wav,sneezing,sneezing,Sneeze,sneezing,Silence
+1-47709-A-16.wav,wind,wind,Wind noise (microphone),wind,Wind
+1-47714-A-16.wav,wind,wind,Wind noise (microphone),wind,Eruption
+1-47819-A-5.wav,cat,cat,Animal,cat,"Domestic animals, pets"
+1-47819-B-5.wav,cat,cat,Cat,cat,"Domestic animals, pets"
+1-47819-C-5.wav,cat,cat,Cat,cat,Cat
+1-47923-A-28.wav,snoring,snoring,Snoring,breathing,Breathing
+1-48298-A-46.wav,church_bells,church_bells,Music,church_bells,Bell
+1-48413-A-38.wav,clock_tick,clock_tick,Tick-tock,clock_tick,Clock
+1-49409-A-8.wav,sheep,sheep,Sheep,sheep,"Livestock, farm animals, working animals"
+1-49409-B-8.wav,sheep,sheep,Sheep,sheep,Animal
+1-50060-A-10.wav,rain,rain,Rain on surface,rain,Water
+1-50454-A-44.wav,engine,engine,Vehicle,engine,Silence
+1-50455-A-44.wav,engine,engine,Vehicle,engine,Vehicle
+1-50623-A-15.wav,water_drops,water_drops,Plop,water_drops,Silence
+1-50625-A-17.wav,pouring_water,water_drops,Drip,water_drops,Drip
+1-50661-A-44.wav,engine,engine,Vehicle,engine,Vehicle
+1-50688-A-17.wav,pouring_water,water_drops,Drip,water_drops,Liquid
+1-51035-A-16.wav,wind,sea_waves,Waves,wind,Wind
+1-51036-A-16.wav,wind,sea_waves,Waves,sea_waves,Ocean
+1-51037-A-16.wav,wind,sea_waves,Waves,sea_waves,Water
+1-51147-A-25.wav,footsteps,keyboard_typing,Computer keyboard,keyboard_typing,Typing
+1-51170-A-18.wav,toilet_flush,toilet_flush,Toilet flush,toilet_flush,Toilet flush
+1-51433-A-17.wav,pouring_water,water_drops,Water,water_drops,Water
+1-51436-A-17.wav,pouring_water,glass_breaking,Glass,water_drops,Drip
+1-51805-A-33.wav,door_wood_creaks,door_wood_creaks,Theremin,crying_baby,"Crying, sobbing"
+1-51805-B-33.wav,door_wood_creaks,dog,Theremin,cat,Music
+1-51805-C-33.wav,door_wood_creaks,breathing,Music,cat,"Domestic animals, pets"
+1-51805-D-33.wav,door_wood_creaks,door_wood_creaks,Music,cat,Fart
+1-51805-E-33.wav,door_wood_creaks,dog,Synthesizer,cat,Animal
+1-51805-F-33.wav,door_wood_creaks,door_wood_creaks,Theremin,dog,Fart
+1-51805-G-33.wav,door_wood_creaks,door_wood_creaks,Synthesizer,engine,Fart
+1-51805-H-33.wav,door_wood_creaks,door_wood_creaks,Synthesizer,keyboard_typing,"Inside, small room"
+1-52266-A-24.wav,coughing,coughing,Throat clearing,coughing,Cough
+1-52290-A-30.wav,door_wood_knock,door_wood_knock,Knock,door_wood_knock,Silence
+1-52323-A-24.wav,coughing,coughing,Throat clearing,coughing,Silence
+1-53444-A-28.wav,snoring,snoring,Snoring,breathing,Breathing
+1-53467-A-47.wav,airplane,airplane,Vehicle,airplane,Vehicle
+1-53501-A-32.wav,keyboard_typing,keyboard_typing,Computer keyboard,keyboard_typing,Typing
+1-53663-A-24.wav,coughing,coughing,Cough,coughing,Cough
+1-53670-A-18.wav,toilet_flush,toilet_flush,Toilet flush,toilet_flush,Water
+1-54065-A-45.wav,train,train,Train,train,Vehicle
+1-54065-B-45.wav,train,train,Train,train,Vehicle
+1-54084-A-42.wav,siren,siren,Siren,siren,Siren
+1-54505-A-21.wav,sneezing,sneezing,Sneeze,breathing,Silence
+1-54747-A-46.wav,church_bells,church_bells,Change ringing (campanology),church_bells,Bell
+1-54752-A-18.wav,toilet_flush,toilet_flush,Toilet flush,toilet_flush,Toilet flush
+1-54918-A-14.wav,chirping_birds,chirping_birds,Bird vocalization,chirping_birds,Wild animals
+1-54918-B-14.wav,chirping_birds,chirping_birds,Bird,chirping_birds,Bird
+1-54958-A-10.wav,rain,rain,Rain on surface,rain,Water
+1-56233-A-9.wav,crow,crow,Crow,crow,Crow
+1-56234-A-9.wav,crow,crow,Crow,crow,Animal
+1-56269-A-18.wav,toilet_flush,toilet_flush,Toilet flush,toilet_flush,Toilet flush
+1-56311-A-10.wav,rain,rain,Rain,rain,Rain
+1-56380-A-5.wav,cat,cat,Meow,crying_baby,"Crying, sobbing"
+1-56380-B-5.wav,cat,cat,Meow,cat,Cat
+1-56907-A-46.wav,church_bells,church_bells,Change ringing (campanology),church_bells,Bell
+1-57163-A-38.wav,clock_tick,clock_tick,Clock,clock_tick,Clock
+1-57316-A-13.wav,crickets,engine,Patter,keyboard_typing,Rattle (instrument)
+1-57318-A-13.wav,crickets,crickets,Cricket,insects,Snake
+1-57795-A-8.wav,sheep,sheep,Sheep,sheep,Sheep
+1-58277-A-3.wav,cow,cow,Cattle,siren,Silence
+1-58792-A-24.wav,coughing,sneezing,Speech,pig,Silence
+1-58923-A-27.wav,brushing_teeth,brushing_teeth,Rub,engine,Squeal
+1-58923-B-27.wav,brushing_teeth,brushing_teeth,Toothbrush,brushing_teeth,Toothbrush
+1-59102-A-13.wav,crickets,insects,Insect,insects,Insect
+1-59324-A-21.wav,sneezing,sneezing,Sneeze,coughing,Silence
+1-59513-A-0.wav,dog,dog,Animal,dog,Dog
+1-5996-A-6.wav,hen,hen,Chicken,hen,Animal
+1-60460-A-36.wav,vacuum_cleaner,vacuum_cleaner,Vacuum cleaner,vacuum_cleaner,Vacuum cleaner
+1-60997-A-20.wav,crying_baby,crying_baby,Crying,crying_baby,"Crying, sobbing"
+1-60997-B-20.wav,crying_baby,crying_baby,Baby cry,crying_baby,"Crying, sobbing"
+1-61212-A-32.wav,keyboard_typing,keyboard_typing,Computer keyboard,keyboard_typing,Typing
+1-61221-A-17.wav,pouring_water,water_drops,Liquid,water_drops,Silence
+1-61252-A-11.wav,sea_waves,sea_waves,Ocean,sea_waves,Ocean
+1-61261-A-44.wav,engine,engine,Vehicle,engine,Vehicle
+1-61534-A-27.wav,brushing_teeth,brushing_teeth,Scratch,breathing,Scratch
+1-62509-A-45.wav,train,train,Train,train,Vehicle
+1-62565-A-44.wav,engine,engine,Vehicle,engine,Vehicle
+1-62594-A-32.wav,keyboard_typing,keyboard_typing,Computer keyboard,keyboard_typing,Speech
+1-62849-A-38.wav,clock_tick,clock_tick,Tick-tock,clock_tick,Mechanisms
+1-62850-A-38.wav,clock_tick,clock_tick,Tick-tock,glass_breaking,"Inside, small room"
+1-63679-A-24.wav,coughing,coughing,Cough,coughing,Cough
+1-63871-A-10.wav,rain,rain,Rain,rain,Water
+1-64398-A-41.wav,chainsaw,chainsaw,Chainsaw,chainsaw,Chainsaw
+1-64398-B-41.wav,chainsaw,chainsaw,Chainsaw,chainsaw,Light engine (high frequency)
+1-64473-A-45.wav,train,train,Train,train,Vehicle
+1-65483-A-13.wav,crickets,insects,Insect,insects,"Outside, rural or natural"
+1-67033-A-37.wav,clock_alarm,clock_alarm,Alarm clock,clock_alarm,"Beep, bleep"
+1-67152-A-17.wav,pouring_water,water_drops,Liquid,water_drops,Silence
+1-67432-A-27.wav,brushing_teeth,brushing_teeth,Toothbrush,brushing_teeth,Rub
+1-68628-A-27.wav,brushing_teeth,brushing_teeth,Toothbrush,breathing,Silence
+1-69422-A-3.wav,cow,cow,Mantra,dog,Speech
+1-69641-A-3.wav,cow,cow,Livestock,cow,Speech
+1-69760-A-16.wav,wind,sea_waves,Ocean,sea_waves,Water
+1-70300-A-45.wav,train,train,Train,train,Vehicle
+1-7057-A-12.wav,crackling_fire,crackling_fire,Fire,crackling_fire,Patter
+1-71030-A-6.wav,hen,hen,Chicken,hen,Animal
+1-72195-A-37.wav,clock_alarm,clock_alarm,Alarm clock,clock_alarm,Silence
+1-72195-B-37.wav,clock_alarm,clock_alarm,Alarm,clock_alarm,Alarm clock
+1-72229-A-6.wav,hen,hen,Chicken,hen,Animal
+1-72229-B-6.wav,hen,hen,Chicken,hen,Animal
+1-72695-A-26.wav,laughing,sneezing,Sneeze,laughing,Speech
+1-73123-A-26.wav,laughing,laughing,Laughter,laughing,Laughter
+1-73585-A-7.wav,insects,insects,Bee,insects,Insect
+1-74517-A-37.wav,clock_alarm,clock_alarm,Alarm clock,clock_alarm,Alarm clock
+1-7456-A-13.wav,crickets,insects,Insect,wind,Vehicle
+1-75162-A-9.wav,crow,crow,Crow,crow,Animal
+1-75189-A-7.wav,insects,insects,Insect,insects,Insect
+1-75190-A-8.wav,sheep,sheep,Sheep,sheep,Sheep
+1-76831-A-42.wav,siren,siren,Police car (siren),siren,Siren
+1-76831-B-42.wav,siren,siren,Siren,siren,Siren
+1-76831-C-42.wav,siren,siren,Siren,siren,Siren
+1-76831-D-42.wav,siren,siren,Siren,siren,Siren
+1-76831-E-42.wav,siren,siren,Siren,siren,Siren
+1-77160-A-3.wav,cow,cow,Livestock,cow,"Livestock, farm animals, working animals"
+1-77241-A-3.wav,cow,cow,Livestock,cow,"Cattle, bovinae"
+1-79113-A-5.wav,cat,cat,Cat,cat,Animal
+1-79220-A-17.wav,pouring_water,water_drops,Liquid,water_drops,Liquid
+1-79236-A-36.wav,vacuum_cleaner,vacuum_cleaner,Vacuum cleaner,vacuum_cleaner,Vacuum cleaner
+1-79711-A-32.wav,keyboard_typing,keyboard_typing,Typing,keyboard_typing,Typing
+1-7973-A-7.wav,insects,insects,Insect,insects,Wild animals
+1-7974-A-49.wav,hand_saw,hand_saw,Rub,hand_saw,Rub
+1-7974-B-49.wav,hand_saw,hand_saw,Sawing,hand_saw,Silence
+1-80785-A-7.wav,insects,insects,Insect,insects,Insect
+1-80840-A-13.wav,crickets,crickets,Cricket,insects,Insect
+1-80841-A-13.wav,crickets,insects,Insect,insects,"Outside, rural or natural"
+1-81001-A-30.wav,door_wood_knock,door_wood_knock,Chopping (food),door_wood_knock,Speech
+1-81001-B-30.wav,door_wood_knock,door_wood_knock,Knock,door_wood_knock,Silence
+1-81269-A-3.wav,cow,cow,Cattle,siren,Animal
+1-81883-A-21.wav,sneezing,sneezing,Sneeze,sneezing,Silence
+1-82817-A-30.wav,door_wood_knock,door_wood_knock,Knock,door_wood_knock,Silence
+1-84393-A-32.wav,keyboard_typing,keyboard_typing,Computer keyboard,keyboard_typing,Typing
+1-84536-A-39.wav,glass_breaking,glass_breaking,Breaking,glass_breaking,Silence
+1-84704-A-39.wav,glass_breaking,glass_breaking,Breaking,glass_breaking,Silence
+1-84705-A-39.wav,glass_breaking,glass_breaking,Smash,glass_breaking,Silence
+1-85168-A-39.wav,glass_breaking,glass_breaking,Breaking,glass_breaking,Silence
+1-85184-A-39.wav,glass_breaking,glass_breaking,Breaking,glass_breaking,Silence
+1-85362-A-0.wav,dog,dog,Animal,dog,"Domestic animals, pets"
+1-88409-A-45.wav,train,train,Train,train,Speech
+1-88409-B-45.wav,train,train,Train,train,Vehicle
+1-88574-A-8.wav,sheep,sheep,Sheep,sheep,"Livestock, farm animals, working animals"
+1-88807-A-39.wav,glass_breaking,glass_breaking,Chink,glass_breaking,Silence
+1-90797-A-15.wav,water_drops,water_drops,Plop,water_drops,Silence
+1-91359-A-11.wav,sea_waves,sea_waves,Ocean,sea_waves,Vehicle
+1-91359-B-11.wav,sea_waves,sea_waves,Vehicle,sea_waves,Vehicle
+1-94036-A-22.wav,clapping,clapping,Applause,clapping,Applause
+1-94231-A-32.wav,keyboard_typing,keyboard_typing,Typing,keyboard_typing,Silence
+1-94231-B-32.wav,keyboard_typing,keyboard_typing,Computer keyboard,keyboard_typing,Silence
+1-96890-A-37.wav,clock_alarm,clock_alarm,Alarm clock,clock_alarm,"Beep, bleep"
+1-96950-A-9.wav,crow,crow,Crow,crow,Silence
+1-96950-B-9.wav,crow,crow,Crow,crow,Animal
+1-97392-A-0.wav,dog,dog,Animal,dog,Animal
+1-977-A-39.wav,glass_breaking,glass_breaking,Breaking,glass_breaking,Silence
+1-9841-A-13.wav,crickets,crickets,Cricket,frog,"Outside, rural or natural"
+1-9886-A-49.wav,hand_saw,hand_saw,Wood,hand_saw,Tools
+1-9887-A-49.wav,hand_saw,hand_saw,Rub,dog,Animal
+1-9887-B-49.wav,hand_saw,hand_saw,Sawing,hand_saw,Silence

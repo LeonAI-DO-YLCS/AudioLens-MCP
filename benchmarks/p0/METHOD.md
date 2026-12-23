@@ -40,3 +40,5 @@ foreach ($n in 1,2,3,4) {
 ~~~
 
 Each trial CSV gives filenames, truth, milliseconds and sampled RSS. Matching NPZ arrays contain native scores in CSV order, key scores. JSON files hold per-process summaries. [score.py](score.py) checks repeated predictions by filename and generates the summary, paired predictions and per-class breakdown. The frozen environment includes an unused filterbank package from preliminary frontend inspection.
+
+The exploratory 95% interval for the mapped accuracy difference resamples scored source IDs with replacement 10,000 times (seed 20261223), retaining all clips in each selected source. It addresses repeated sources within this fold, not label-map bias or generalization to new environments.
