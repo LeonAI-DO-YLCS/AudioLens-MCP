@@ -1,0 +1,11 @@
+candidate,task,reported_map_points,protocol,params_m,license_scope,source,additional_source
+YAMNet,window tags,30.6,balanced AudioSet 521,,check exact distribution,https://github.com/tensorflow/models/blob/master/research/audioset/yamnet/README.md,https://www.tensorflow.org/tutorials/audio/transfer_learning_audio
+CED-Tiny,clip tags,48.1,AS-2M,5.5,HF card Apache-2.0 and reference repo GPL-3.0,https://huggingface.co/mispeech/ced-tiny,https://github.com/RicherMans/CED
+EfficientAT mn05_as,clip tags,44.3,AudioSet selected checkpoint,1.43,MIT repo,https://github.com/fschmid56/EfficientAT,https://github.com/fschmid56/EfficientAT/blob/main/inference.py
+EfficientAT mn10_as,clip tags,47.1,AudioSet selected checkpoint,4.88,MIT repo,https://github.com/fschmid56/EfficientAT,https://github.com/fschmid56/EfficientAT/blob/main/inference.py
+PANNs Cnn14,clip tags,43.1,AudioSet,,MIT repo,https://github.com/qiuqiangkong/audioset_tagging_cnn,https://zenodo.org/records/3987831
+PANNs Cnn14_DecisionLevelMax,frame scores,38.5,AudioSet tagging checkpoint metric not event F1,,MIT repo,https://github.com/qiuqiangkong/audioset_tagging_cnn,https://zenodo.org/records/3987831
+AudioMAE ViT-B fine-tuned,clip tags,47.3,AudioSet AS-2M,,CC BY 4.0 per project README,https://github.com/facebookresearch/AudioMAE,https://arxiv.org/abs/2207.06405
+BEATs single,clip tags,48.6,AS-2M single,90,MIT unilm repo,https://proceedings.mlr.press/v202/chen23ag/chen23ag.pdf,https://github.com/microsoft/unilm/tree/master/beats
+BEATs ensemble,reference only,50.6,AS-2M ensemble,,MIT unilm repo,https://proceedings.mlr.press/v202/chen23ag/chen23ag.pdf,https://github.com/microsoft/unilm/tree/master/beats
+LAION CLAP HTSAT unfused,audio text retrieval,,zero-shot candidate ranking,,Apache-2.0 HF card,https://huggingface.co/laion/clap-htsat-unfused,https://huggingface.co/laion/clap-htsat-unfused/blob/main/preprocessor_config.json
