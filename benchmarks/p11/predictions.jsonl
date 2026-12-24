@@ -1,0 +1,81 @@
+{"id": 0, "truth": {"dog": 0.4, "rain": 0.4}, "win": ["engine", "dog"], "pred": {"engine": 0.64, "dog": 0.0}, "gated": [], "active_ms": 170}
+{"id": 1, "truth": {"rain": 0.4, "door_wood_knock": 0.8}, "win": ["engine", "door_wood_knock"], "pred": {"engine": 1.28, "door_wood_knock": 0.96}, "gated": ["engine"], "active_ms": 1770}
+{"id": 2, "truth": {"door_wood_knock": 0.4, "helicopter": 1.2}, "win": ["door_wood_knock", "engine"], "pred": {"door_wood_knock": 0.0, "engine": 1.28}, "gated": ["door_wood_knock"], "active_ms": 540}
+{"id": 3, "truth": {"helicopter": 0.4, "siren": 1.6}, "win": ["siren", "engine"], "pred": {"siren": 1.92, "engine": 0.64}, "gated": ["siren"], "active_ms": 1110}
+{"id": 4, "truth": {"siren": 0.4, "engine": 0.4}, "win": ["engine", "siren"], "pred": {"engine": 1.28, "siren": 1.28}, "gated": [], "active_ms": 1230}
+{"id": 5, "truth": {"engine": 0.4, "vacuum_cleaner": 0.8}, "win": ["engine", "vacuum_cleaner"], "pred": {"engine": 0.96, "vacuum_cleaner": 0.96}, "gated": [], "active_ms": 2000}
+{"id": 6, "truth": {"vacuum_cleaner": 0.4, "coughing": 1.2}, "win": ["vacuum_cleaner", "coughing"], "pred": {"vacuum_cleaner": 0.32, "coughing": 2.56}, "gated": ["vacuum_cleaner", "coughing"], "active_ms": 420}
+{"id": 7, "truth": {"coughing": 0.4, "dog": 1.6}, "win": ["dog", "coughing"], "pred": {"dog": 1.6, "coughing": 0.0}, "gated": ["dog", "coughing"], "active_ms": 0}
+{"id": 8, "truth": {"dog": 0.4, "door_wood_knock": 0.8}, "win": ["door_wood_knock", "dog"], "pred": {"door_wood_knock": 1.28, "dog": 0.0}, "gated": ["door_wood_knock", "dog"], "active_ms": 0}
+{"id": 9, "truth": {"rain": 0.4, "helicopter": 1.2}, "win": ["rain", "engine"], "pred": {"rain": 0.32, "engine": 2.88}, "gated": ["rain"], "active_ms": 1600}
+{"id": 10, "truth": {"door_wood_knock": 0.4, "siren": 1.6}, "win": ["siren", "door_wood_knock"], "pred": {"siren": 1.6, "door_wood_knock": 0.32}, "gated": ["siren", "door_wood_knock"], "active_ms": 0}
+{"id": 11, "truth": {"helicopter": 0.4, "engine": 0.4}, "win": ["engine", "helicopter"], "pred": {"engine": 1.6, "helicopter": 0.64}, "gated": ["engine"], "active_ms": 2400}
+{"id": 12, "truth": {"siren": 0.4, "vacuum_cleaner": 0.8}, "win": ["siren", "engine"], "pred": {"siren": 0.0, "engine": 0.96}, "gated": ["siren"], "active_ms": 1990}
+{"id": 13, "truth": {"engine": 0.4, "coughing": 1.2}, "win": ["coughing", "dog"], "pred": {"coughing": 0.96, "dog": 1.92}, "gated": [], "active_ms": 530}
+{"id": 14, "truth": {"vacuum_cleaner": 0.4, "dog": 1.6}, "win": ["dog", "vacuum_cleaner"], "pred": {"dog": 1.6, "vacuum_cleaner": 0.64}, "gated": ["dog"], "active_ms": 250}
+{"id": 15, "truth": {"coughing": 0.4, "rain": 0.4}, "win": ["rain", "dog"], "pred": {"rain": 1.28, "dog": 0.0}, "gated": [], "active_ms": 280}
+{"id": 16, "truth": {"dog": 0.4, "helicopter": 1.2}, "win": ["dog", "engine"], "pred": {"dog": 0.0, "engine": 2.56}, "gated": ["dog"], "active_ms": 410}
+{"id": 17, "truth": {"rain": 0.4, "siren": 1.6}, "win": ["siren", "rain"], "pred": {"siren": 2.56, "rain": 0.32}, "gated": ["siren"], "active_ms": 1200}
+{"id": 18, "truth": {"door_wood_knock": 0.4, "engine": 0.4}, "win": ["engine", "door_wood_knock"], "pred": {"engine": 1.28, "door_wood_knock": 0.32}, "gated": ["engine"], "active_ms": 380}
+{"id": 19, "truth": {"helicopter": 0.4, "vacuum_cleaner": 0.8}, "win": ["engine", "helicopter"], "pred": {"engine": 0.96, "helicopter": 0.64}, "gated": ["engine"], "active_ms": 2000}
+{"id": 20, "truth": {"siren": 0.4, "coughing": 1.2}, "win": ["siren", "coughing"], "pred": {"siren": 0.32, "coughing": 2.56}, "gated": ["siren", "coughing"], "active_ms": 750}
+{"id": 21, "truth": {"engine": 0.4, "dog": 1.6}, "win": ["dog", "engine"], "pred": {"dog": 2.24, "engine": 0.96}, "gated": ["dog"], "active_ms": 570}
+{"id": 22, "truth": {"vacuum_cleaner": 0.4, "rain": 0.4}, "win": ["engine", "vacuum_cleaner"], "pred": {"engine": 0.96, "vacuum_cleaner": 0.64}, "gated": [], "active_ms": 2400}
+{"id": 23, "truth": {"coughing": 0.4, "door_wood_knock": 0.8}, "win": ["door_wood_knock", "coughing"], "pred": {"door_wood_knock": 1.6, "coughing": 0.0}, "gated": ["door_wood_knock", "coughing"], "active_ms": 330}
+{"id": 24, "truth": {"dog": 0.4, "siren": 1.6}, "win": ["siren", "dog"], "pred": {"siren": 2.24, "dog": 0.32}, "gated": ["siren", "dog"], "active_ms": 320}
+{"id": 25, "truth": {"rain": 0.4, "engine": 0.4}, "win": ["engine", "rain"], "pred": {"engine": 1.28, "rain": 0.32}, "gated": ["engine"], "active_ms": 2400}
+{"id": 26, "truth": {"door_wood_knock": 0.4, "vacuum_cleaner": 0.8}, "win": ["vacuum_cleaner", "door_wood_knock"], "pred": {"vacuum_cleaner": 1.6, "door_wood_knock": 0.0}, "gated": ["vacuum_cleaner"], "active_ms": 1400}
+{"id": 27, "truth": {"helicopter": 0.4, "coughing": 1.2}, "win": ["engine", "dog"], "pred": {"engine": 0.64, "dog": 2.24}, "gated": [], "active_ms": 950}
+{"id": 28, "truth": {"siren": 0.4, "dog": 1.6}, "win": ["dog", "siren"], "pred": {"dog": 2.56, "siren": 0.0}, "gated": ["dog", "siren"], "active_ms": 700}
+{"id": 29, "truth": {"engine": 0.4, "rain": 0.4}, "win": ["engine", "rain"], "pred": {"engine": 1.6, "rain": 0.96}, "gated": [], "active_ms": 2400}
+{"id": 30, "truth": {"vacuum_cleaner": 0.4, "door_wood_knock": 0.8}, "win": ["door_wood_knock", "vacuum_cleaner"], "pred": {"door_wood_knock": 2.88, "vacuum_cleaner": 1.28}, "gated": [], "active_ms": 1020}
+{"id": 31, "truth": {"coughing": 0.4, "helicopter": 1.2}, "win": ["coughing", "engine"], "pred": {"coughing": 0.0, "engine": 1.92}, "gated": ["coughing"], "active_ms": 270}
+{"id": 32, "truth": {"dog": 0.4, "engine": 0.4}, "win": ["dog", "engine"], "pred": {"dog": 0.0, "engine": 1.6}, "gated": ["dog"], "active_ms": 320}
+{"id": 33, "truth": {"rain": 0.4, "vacuum_cleaner": 0.8}, "win": ["rain", "engine"], "pred": {"rain": 0.32, "engine": 1.92}, "gated": [], "active_ms": 2000}
+{"id": 34, "truth": {"door_wood_knock": 0.4, "coughing": 1.2}, "win": ["door_wood_knock", "coughing"], "pred": {"door_wood_knock": 0.32, "coughing": 1.6}, "gated": ["door_wood_knock", "coughing"], "active_ms": 380}
+{"id": 35, "truth": {"helicopter": 0.4, "dog": 1.6}, "win": ["dog", "helicopter"], "pred": {"dog": 1.92, "helicopter": 0.96}, "gated": ["dog"], "active_ms": 360}
+{"id": 36, "truth": {"siren": 0.4, "rain": 0.4}, "win": ["siren", "engine"], "pred": {"siren": 0.32, "engine": 0.96}, "gated": ["siren"], "active_ms": 2400}
+{"id": 37, "truth": {"engine": 0.4, "door_wood_knock": 0.8}, "win": ["engine", "door_wood_knock"], "pred": {"engine": 1.6, "door_wood_knock": 0.64}, "gated": ["engine"], "active_ms": 230}
+{"id": 38, "truth": {"vacuum_cleaner": 0.4, "helicopter": 1.2}, "win": ["engine", "vacuum_cleaner"], "pred": {"engine": 2.24, "vacuum_cleaner": 0.64}, "gated": [], "active_ms": 1600}
+{"id": 39, "truth": {"coughing": 0.4, "siren": 1.6}, "win": ["siren", "coughing"], "pred": {"siren": 2.56, "coughing": 0.0}, "gated": ["siren", "coughing"], "active_ms": 470}
+{"id": 40, "truth": {"dog": 0.4, "vacuum_cleaner": 0.8}, "win": ["vacuum_cleaner", "dog"], "pred": {"vacuum_cleaner": 0.64, "dog": 0.0}, "gated": [], "active_ms": 920}
+{"id": 41, "truth": {"rain": 0.4, "coughing": 1.2}, "win": ["rain", "engine"], "pred": {"rain": 0.32, "engine": 2.56}, "gated": ["rain"], "active_ms": 550}
+{"id": 42, "truth": {"door_wood_knock": 0.4, "dog": 1.6}, "win": ["door_wood_knock", "dog"], "pred": {"door_wood_knock": 0.32, "dog": 1.6}, "gated": ["door_wood_knock"], "active_ms": 160}
+{"id": 43, "truth": {"helicopter": 0.4, "rain": 0.4}, "win": ["engine", "rain"], "pred": {"engine": 1.6, "rain": 0.32}, "gated": ["engine"], "active_ms": 2400}
+{"id": 44, "truth": {"siren": 0.4, "door_wood_knock": 0.8}, "win": ["siren", "engine"], "pred": {"siren": 0.32, "engine": 2.56}, "gated": ["siren"], "active_ms": 800}
+{"id": 45, "truth": {"engine": 0.4, "helicopter": 1.2}, "win": ["engine", "helicopter"], "pred": {"engine": 0.64, "helicopter": 0.96}, "gated": ["engine"], "active_ms": 1600}
+{"id": 46, "truth": {"vacuum_cleaner": 0.4, "siren": 1.6}, "win": ["vacuum_cleaner", "siren"], "pred": {"vacuum_cleaner": 0.64, "siren": 2.56}, "gated": [], "active_ms": 520}
+{"id": 47, "truth": {"coughing": 0.4, "engine": 0.4}, "win": ["coughing", "dog"], "pred": {"coughing": 2.56, "dog": 0.96}, "gated": [], "active_ms": 980}
+{"id": 48, "truth": {"dog": 0.4, "coughing": 1.2}, "win": ["dog", "coughing"], "pred": {"dog": 0.0, "coughing": 1.28}, "gated": ["dog"], "active_ms": 90}
+{"id": 49, "truth": {"rain": 0.4, "dog": 1.6}, "win": ["dog", "rain"], "pred": {"dog": 0.96, "rain": 1.92}, "gated": ["dog"], "active_ms": 160}
+{"id": 50, "truth": {"door_wood_knock": 0.4, "rain": 0.4}, "win": ["rain", "door_wood_knock"], "pred": {"rain": 0.96, "door_wood_knock": 0.32}, "gated": ["rain"], "active_ms": 1370}
+{"id": 51, "truth": {"helicopter": 0.4, "door_wood_knock": 0.8}, "win": ["engine", "helicopter"], "pred": {"engine": 0.96, "helicopter": 0.96}, "gated": ["engine"], "active_ms": 660}
+{"id": 52, "truth": {"siren": 0.4, "helicopter": 1.2}, "win": ["siren", "engine"], "pred": {"siren": 0.64, "engine": 2.24}, "gated": ["siren"], "active_ms": 1600}
+{"id": 53, "truth": {"engine": 0.4, "siren": 1.6}, "win": ["siren", "engine"], "pred": {"siren": 1.92, "engine": 0.64}, "gated": ["siren"], "active_ms": 1200}
+{"id": 54, "truth": {"vacuum_cleaner": 0.4, "engine": 0.4}, "win": ["vacuum_cleaner", "engine"], "pred": {"vacuum_cleaner": 0.64, "engine": 1.92}, "gated": ["vacuum_cleaner"], "active_ms": 2400}
+{"id": 55, "truth": {"coughing": 0.4, "vacuum_cleaner": 0.8}, "win": ["dog", "coughing"], "pred": {"dog": 2.24, "coughing": 0.32}, "gated": [], "active_ms": 1350}
+{"id": 56, "truth": {"dog": 0.4, "rain": 1.6}, "win": ["dog", "rain"], "pred": {"dog": 0.0, "rain": 3.2}, "gated": ["dog"], "active_ms": 380}
+{"id": 57, "truth": {"rain": 0.4, "door_wood_knock": 0.4}, "win": ["rain", "engine"], "pred": {"rain": 1.28, "engine": 1.6}, "gated": [], "active_ms": 380}
+{"id": 58, "truth": {"door_wood_knock": 0.4, "helicopter": 0.8}, "win": ["door_wood_knock", "engine"], "pred": {"door_wood_knock": 0.0, "engine": 1.92}, "gated": ["door_wood_knock"], "active_ms": 90}
+{"id": 59, "truth": {"helicopter": 0.4, "siren": 1.2}, "win": ["siren", "engine"], "pred": {"siren": 2.24, "engine": 0.96}, "gated": [], "active_ms": 1600}
+{"id": 60, "truth": {"siren": 0.4, "engine": 1.6}, "win": ["siren", "engine"], "pred": {"siren": 0.0, "engine": 2.88}, "gated": ["siren"], "active_ms": 1200}
+{"id": 61, "truth": {"engine": 0.4, "vacuum_cleaner": 0.4}, "win": ["engine", "vacuum_cleaner"], "pred": {"engine": 1.28, "vacuum_cleaner": 0.64}, "gated": [], "active_ms": 2400}
+{"id": 62, "truth": {"vacuum_cleaner": 0.4, "coughing": 0.8}, "win": ["vacuum_cleaner", "engine"], "pred": {"vacuum_cleaner": 1.28, "engine": 0.64}, "gated": [], "active_ms": 800}
+{"id": 63, "truth": {"coughing": 0.4, "dog": 1.2}, "win": ["dog", "coughing"], "pred": {"dog": 1.6, "coughing": 0.64}, "gated": ["dog", "coughing"], "active_ms": 50}
+{"id": 64, "truth": {"dog": 0.4}, "win": ["dog", "coughing"], "pred": {"dog": 0.0, "coughing": 0.0}, "gated": [], "active_ms": 0}
+{"id": 65, "truth": {"dog": 0.4}, "win": ["dog", "coughing"], "pred": {"dog": 0.0, "coughing": 2.24}, "gated": ["dog"], "active_ms": 0}
+{"id": 66, "truth": {"rain": 0.6}, "win": ["rain", "engine"], "pred": {"rain": 0.64, "engine": 1.92}, "gated": ["rain"], "active_ms": 0}
+{"id": 67, "truth": {"rain": 0.6}, "win": ["rain", "engine"], "pred": {"rain": 0.64, "engine": 2.56}, "gated": ["rain"], "active_ms": 0}
+{"id": 68, "truth": {"door_wood_knock": 0.8}, "win": ["door_wood_knock", "engine"], "pred": {"door_wood_knock": 0.64, "engine": 0.0}, "gated": ["door_wood_knock"], "active_ms": 0}
+{"id": 69, "truth": {"door_wood_knock": 0.8}, "win": ["door_wood_knock", "engine"], "pred": {"door_wood_knock": 0.64, "engine": 0.0}, "gated": ["door_wood_knock"], "active_ms": 0}
+{"id": 70, "truth": {"helicopter": 1.0}, "win": ["engine", "helicopter"], "pred": {"engine": 1.6, "helicopter": 0.96}, "gated": ["engine"], "active_ms": 0}
+{"id": 71, "truth": {"helicopter": 1.0}, "win": ["helicopter", "engine"], "pred": {"helicopter": 1.6, "engine": 1.92}, "gated": [], "active_ms": 0}
+{"id": 72, "truth": {"siren": 0.4}, "win": ["dog", "siren"], "pred": {"dog": 1.28, "siren": 0.0}, "gated": [], "active_ms": 0}
+{"id": 73, "truth": {"siren": 0.4}, "win": ["siren", "engine"], "pred": {"siren": 0.0, "engine": 0.0}, "gated": ["siren"], "active_ms": 0}
+{"id": 74, "truth": {"engine": 0.6}, "win": ["engine", "helicopter"], "pred": {"engine": 1.6, "helicopter": 0.96}, "gated": [], "active_ms": 0}
+{"id": 75, "truth": {"engine": 0.6}, "win": ["engine", "helicopter"], "pred": {"engine": 0.32, "helicopter": 0.0}, "gated": ["engine"], "active_ms": 0}
+{"id": 76, "truth": {"vacuum_cleaner": 0.8}, "win": ["vacuum_cleaner", "engine"], "pred": {"vacuum_cleaner": 0.64, "engine": 1.6}, "gated": ["vacuum_cleaner"], "active_ms": 0}
+{"id": 77, "truth": {"vacuum_cleaner": 0.8}, "win": ["engine", "vacuum_cleaner"], "pred": {"engine": 0.64, "vacuum_cleaner": 0.96}, "gated": [], "active_ms": 0}
+{"id": 78, "truth": {"coughing": 1.0}, "win": ["coughing", "dog"], "pred": {"coughing": 0.64, "dog": 1.92}, "gated": ["coughing"], "active_ms": 0}
+{"id": 79, "truth": {"coughing": 1.0}, "win": ["coughing", "dog"], "pred": {"coughing": 0.64, "dog": 3.52}, "gated": ["coughing"], "active_ms": 0}
+{"id": 80, "truth": {}, "win": ["engine", "dog"], "pred": {"engine": 0.96, "dog": 0.0}, "gated": [], "active_ms": 0}
